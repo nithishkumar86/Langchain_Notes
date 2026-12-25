@@ -1,0 +1,51 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "nyjTv4_5-00G99o38i-m5",
+      "type": "text",
+      "x": 371.437096777607,
+      "y": 166.97232055664062,
+      "width": 794.6147590815048,
+      "height": 574.0003051757824,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a0",
+      "roundness": null,
+      "seed": 1547164764,
+      "version": 845,
+      "versionNonce": 120324403,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1797657167421,
+      "link": null,
+      "locked": false,
+      "text": "1.Langchain Introduction\n2.Create a first Agent\n3.Different opensoure models\n4.Integrate Tool Call in Agent\n5.Structured output in Agent\n6.streaming in Agent\n7.Understanding MiddleWare in Langchain\n7.prebuilt Middleware\n8.Guardrails in Langchain\n9.Human in the Loop\n10.multiagents\n11.subagents in langchain",
+      "fontSize": 35.43211760344336,
+      "fontFamily": 6,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "1.Langchain Introduction\n2.Create a first Agent\n3.Different opensoure models\n4.Integrate Tool Call in Agent\n5.Structured output in Agent\n6.streaming in Agent\n7.Understanding MiddleWare in Langchain\n7.prebuilt Middleware\n8.Guardrails in Langchain\n9.Human in the Loop\n10.multiagents\n11.subagents in langchain",
+      "autoResize": false,
+      "lineHeight": 1.35
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}
